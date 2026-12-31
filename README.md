@@ -42,4 +42,4 @@ The installer has no code-signing certificate, so Windows may show a "Windows pr
 
 ## Lisans ve kaynak / Licence and source
 
-AKTR, [YTubic](https://github.com/NUber-dev/YTubic) (© George Shyshov) üzerine kuruludur ve GPL-3.0 ile dağıtılır. Her sürümün kaynak kodu aynı sürümün dosyaları arasındadır. / AKTR is built on [YTubic](https://github.com/NUber-dev/YTubic) (© George Shyshov) and is distributed under GPL-3.0. The source code of every version is among that version's files.
+AKTR, [YTubic](https://github.com/NUber-dev/YTubic) (© George Shyshov) üzerine kuruludur ve GPL-3.0 ile dağıtılır. Her sürümün kaynak kodu aynı sürümün dosyaları arasındadır. Uygulamanın simgesi bir Arknights karakterini gösterir; hakları sahiplerine aittir ve GPL-3.0 kapsamında değildir. / AKTR is built on [YTubic](https://github.com/NUber-dev/YTubic) (© George Shyshov) and is distributed under GPL-3.0. The source code of every version is among that version's files. The app's icon shows a character of Arknights; it belongs to its respective owners and is not covered by GPL-3.0.
