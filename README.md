@@ -1,16 +1,16 @@
-<img src="icon.png" alt="AKTR" width="96">
+<img src="icon.png" alt="ARKTR" width="96">
 
-# AKTR
+# ARKTR
 
-> AKTR, topluluk tarafından geliştirilen, resmî olmayan bir hayran uygulamasıdır. Hypergryph (HG), Yostar veya ilgili hak sahipleriyle bağlantılı değildir; onlar tarafından geliştirilmemiş, desteklenmemiş veya onaylanmamıştır. Arknights, Arknights: Endfield ve ilgili markalar ile oyun içerikleri kendi hak sahiplerine aittir.
+> ARKTR, topluluk tarafından geliştirilen, resmî olmayan bir hayran uygulamasıdır. Hypergryph (HG), Yostar veya ilgili hak sahipleriyle bağlantılı değildir; onlar tarafından geliştirilmemiş, desteklenmemiş veya onaylanmamıştır. Arknights, Arknights: Endfield ve ilgili markalar ile oyun içerikleri kendi hak sahiplerine aittir.
 
-> AKTR is an unofficial fan application made by the community. It is not affiliated with Hypergryph (HG), Yostar or the related rights holders, and has not been developed, endorsed or approved by them. Arknights, Arknights: Endfield, and the related trademarks and game content belong to their respective owners.
+> ARKTR is an unofficial fan application made by the community. It is not affiliated with Hypergryph (HG), Yostar or the related rights holders, and has not been developed, endorsed or approved by them. Arknights, Arknights: Endfield, and the related trademarks and game content belong to their respective owners.
 
 ## Türkçe
 
 Arknights ve Arknights: Endfield için haberler, takvim, hikâye okuyucusu, pull hesaplayıcı, yerel müzik arşivi ve OST kataloğu olan bir Windows uygulaması.
 
-**Kurulum:** [Releases](../../releases/latest) sayfasından `AKTR-Setup.exe` dosyasını indirip çalıştır. Başka dosya gerekmez, yönetici izni istemez. Windows 10 veya 11 (64 bit) gerekir.
+**Kurulum:** [Releases](../../releases/latest) sayfasından `ARKTR-Setup.exe` dosyasını indirip çalıştır. Başka dosya gerekmez, yönetici izni istemez. Windows 10 veya 11 (64 bit) gerekir.
 
 Kurucunun kod imzası yok, bu yüzden Windows "Bilgisayarınızı korudu" uyarısı gösterebilir. Dosyanın SHA-256 değeri her sürümün açıklamasında yazar.
 
@@ -34,7 +34,7 @@ Kurucunun kod imzası yok, bu yüzden Windows "Bilgisayarınızı korudu" uyarı
 
 A Windows app with news, a calendar, a story reader, a pull calculator, a local music archive and an OST catalogue for Arknights and Arknights: Endfield.
 
-**Install:** download `AKTR-Setup.exe` from [Releases](../../releases/latest) and run it. No other file and no administrator rights are needed. Windows 10 or 11 (64-bit) is required.
+**Install:** download `ARKTR-Setup.exe` from [Releases](../../releases/latest) and run it. No other file and no administrator rights are needed. Windows 10 or 11 (64-bit) is required.
 
 The installer has no code-signing certificate, so Windows may show a "Windows protected your PC" warning. Every release lists the file's SHA-256.
 
@@ -56,4 +56,4 @@ The installer has no code-signing certificate, so Windows may show a "Windows pr
 
 ## Lisans ve kaynak / Licence and source
 
-AKTR, [YTubic](https://github.com/NUber-dev/YTubic) (© George Shyshov) üzerine kuruludur ve GPL-3.0 ile dağıtılır. Her sürümün kaynak kodu aynı sürümün dosyaları arasındadır. Uygulamanın simgesi bir Arknights karakterini gösterir; hakları sahiplerine aittir ve GPL-3.0 kapsamında değildir. / AKTR is built on [YTubic](https://github.com/NUber-dev/YTubic) (© George Shyshov) and is distributed under GPL-3.0. The source code of every version is among that version's files. The app's icon shows a character of Arknights; it belongs to its respective owners and is not covered by GPL-3.0.
+ARKTR, [YTubic](https://github.com/NUber-dev/YTubic) (© George Shyshov) üzerine kuruludur ve GPL-3.0 ile dağıtılır. Her sürümün kaynak kodu aynı sürümün dosyaları arasındadır. Uygulamanın simgesi bir Arknights karakterini gösterir; hakları sahiplerine aittir ve GPL-3.0 kapsamında değildir. / ARKTR is built on [YTubic](https://github.com/NUber-dev/YTubic) (© George Shyshov) and is distributed under GPL-3.0. The source code of every version is among that version's files. The app's icon shows a character of Arknights; it belongs to its respective owners and is not covered by GPL-3.0.
