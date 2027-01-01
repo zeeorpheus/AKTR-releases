@@ -6,7 +6,7 @@
 
 ## Türkçe
 
-Arknights ve Arknights: Endfield için haberler, takvim, pull hesaplayıcı, yerel müzik arşivi ve OST kataloğu olan bir Windows uygulaması.
+Arknights ve Arknights: Endfield için haberler, takvim, hikâye okuyucusu, pull hesaplayıcı, yerel müzik arşivi ve OST kataloğu olan bir Windows uygulaması.
 
 **Kurulum:** [Releases](../../releases/latest) sayfasından `AKTR-Setup.exe` dosyasını indirip çalıştır. Başka dosya gerekmez, yönetici izni istemez. Windows 10 veya 11 (64 bit) gerekir.
 
@@ -14,17 +14,21 @@ Kurucunun kod imzası yok, bu yüzden Windows "Bilgisayarınızı korudu" uyarı
 
 **Güncelleme:** Uygulamada Ayarlar → Hakkında → Güncellemeleri kontrol et. İndirmeyi ve yeniden başlatmayı sen başlatırsın.
 
+**Hikâyeler:** Arknights → Hikâye'de ana hikâye, etkinlikler ve kısa hikâyeler listelenir. Bir bölümü "İndir ve oku" ile tek tek, "İndirmeler" görünümünden topluca indirebilirsin; indirilenler internet olmadan da okunur. Metinler İngilizcedir ve bu uygulamayla bağlantısı olmayan herkese açık [ArknightsGamedata](https://github.com/ArknightsAssets/ArknightsGamedata) deposundan gelir, uygulamanın içinde bulunmaz. Sahne görselleri ve sesleri indirilmez.
+
+**Favoriler, listeler ve yedek:** OST parçalarından ve kendi dosyalarından çalma listeleri yapabilirsin. Ayarlar → Yedekle ve geri yükle okuma yerini, yer imlerini, favorileri, listeleri ve ayarları tek dosyaya yazar; hikâye metni, müzik dosyası veya hesap bilgisi yazmaz.
+
 **Takvimdeki tahminler:** İsteğe bağlıdır; takvim ilk açıldığında sorulur, Ayarlar → Takvim'den değiştirilir. Çin sunucusundaki etkinlik tarihleri [PRTS](https://prts.wiki) vikisinden gelir (CC BY-NC-SA 4.0). Tahminler resmî değildir.
 
 **OST kataloğu:** Parçalar YouTube'un kendi oynatıcısıyla uygulamanın içinde çalar, hesap gerekmez; kendi müzik dosyaların da listede tanınır. Katalog ad, kullanım yeri ve bağlantı içerir, ses veya kapak dosyası içermez. Arknights bilgilerinin bir bölümü [PRTS](https://prts.wiki) vikisinden (CC BY-NC-SA 4.0), Endfield bilgilerinin bir bölümü [Endfield Hub](https://endfieldhub.org)'dan gelir; tam liste kaynak arşivindeki `shared/SOURCES.txt` dosyasında.
 
 **Haberler:** Arknights ve Endfield duyuruları resmî sitelerden gelir ve uygulama güncellemesi gerektirmeden yenilenir.
 
-**Uygulamada olmayanlar:** Oyunların hikâye metinleri, tabloları, görselleri veya sesleri uygulamada yoktur ve buradan indirilemez; Operator Record da buna dahildir. Operatör, silah ve arşiv sayfaları ile Reader, bilgisayarında bir içerik klasörün varsa onu seçince açılır.
+**Uygulamada olmayanlar:** Oyunların hikâye metinleri, tabloları, görselleri veya sesleri kurucuda ve bu depoda yoktur; Operator Record da buna dahildir. Operatör, silah ve arşiv sayfaları ile görselli sahneler, bilgisayarında bir içerik klasörün varsa onu seçince açılır.
 
 ## English
 
-A Windows app with news, a calendar, a pull calculator, a local music archive and an OST catalogue for Arknights and Arknights: Endfield.
+A Windows app with news, a calendar, a story reader, a pull calculator, a local music archive and an OST catalogue for Arknights and Arknights: Endfield.
 
 **Install:** download `AKTR-Setup.exe` from [Releases](../../releases/latest) and run it. No other file and no administrator rights are needed. Windows 10 or 11 (64-bit) is required.
 
@@ -32,13 +36,17 @@ The installer has no code-signing certificate, so Windows may show a "Windows pr
 
 **Update:** in the app, Settings → About → Check for updates. You start the download and the restart yourself.
 
+**Stories:** Arknights → Story lists the main story, the events and the vignettes. "Download and read" takes a single part, the "Downloads" view any number of them; what is downloaded can be read without a connection. The texts are in English and come from the public [ArknightsGamedata](https://github.com/ArknightsAssets/ArknightsGamedata) repository, which has no connection with this app; they are not inside the app. Pictures and sound of the scenes are not downloaded.
+
+**Favourites, lists and backup:** make playlists of OST tracks and your own files. Settings → Backup and restore writes your place in the stories, bookmarks, favourites, lists and settings into one file, and never story text, music files or account details.
+
 **Estimates in the calendar:** optional; the calendar asks the first time it is opened, and Settings → Calendar changes the answer. The dates of the events in China come from the [PRTS](https://prts.wiki) wiki (CC BY-NC-SA 4.0). Estimates are not official.
 
 **OST catalogue:** tracks play inside the app through YouTube's own player, without an account; your own music files are recognised in the list too. The catalogue holds names, places and links, no sound and no cover file. Part of the Arknights details comes from the [PRTS](https://prts.wiki) wiki (CC BY-NC-SA 4.0), part of the Endfield details from [Endfield Hub](https://endfieldhub.org); the full list is in `shared/SOURCES.txt` in the source archive.
 
 **News:** the notices for Arknights and Endfield come from the official sites and renew themselves without an update of the app.
 
-**What is not included:** story text, tables, pictures or sound of the games are not in the app and cannot be downloaded here, Operator Records included. The operator, weapon and archive pages and the Reader open once you choose a content folder, if you have one on your computer.
+**What is not included:** story text, tables, pictures or sound of the games are neither in the installer nor in this repository, Operator Records included. The operator, weapon and archive pages, and scenes with pictures, open once you choose a content folder, if you have one on your computer.
 
 ## Lisans ve kaynak / Licence and source
 
