@@ -28,7 +28,7 @@ Kurucunun kod imzası yok, bu yüzden Windows "Bilgisayarınızı korudu" uyarı
 
 **Discord:** İsteğe bağlıdır ve kapalı gelir. Ayarlar → Bağlantılar'dan açarsan profilinde dinlediğin parça, okuduğun hikâye veya açık wiki sayfasının başlığı görünür. Dosya yolu, profil verisi ve oturum bilgisi paylaşılmaz.
 
-**Uygulamada olmayanlar:** Oyunların hikâye metinleri, tabloları, görselleri veya sesleri kurucuda ve bu depoda yoktur; Operator Record da buna dahildir. Operatör, silah ve arşiv sayfaları ile görselli sahneler, bilgisayarında bir içerik klasörün varsa onu seçince açılır.
+**Uygulamada olmayanlar:** Oyunların hikâye metinleri, tabloları, görselleri veya sesleri kurucuda ve bu depoda yoktur; Operator Record da buna dahildir. Operatör, silah ve arşiv sayfaları ile görselli sahneler, ayrı yayımlanan içerik paketini uygulamadan indirince veya bilgisayarındaki bir içerik klasörünü seçince açılır.
 
 ## English
 
@@ -52,7 +52,7 @@ The installer has no code-signing certificate, so Windows may show a "Windows pr
 
 **Discord:** optional and off at first. Settings → Integrations shows the track you listen to, the story you read or the title of the open wiki page on your profile. File paths, profile data and sessions are not shared.
 
-**What is not included:** story text, tables, pictures or sound of the games are neither in the installer nor in this repository, Operator Records included. The operator, weapon and archive pages, and scenes with pictures, open once you choose a content folder, if you have one on your computer.
+**What is not included:** story text, tables, pictures or sound of the games are neither in the installer nor in this repository, Operator Records included. The operator, weapon and archive pages, and scenes with pictures, open once you download the content pack, which is published apart, from within the app, or choose a content folder on your computer.
 
 ## Lisans ve kaynak / Licence and source
 
